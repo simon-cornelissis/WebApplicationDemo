@@ -1,0 +1,14 @@
+@WebApplicationDemo_HostAddress = https://localhost:7278
+
+
+###
+
+GET {{WebApplicationDemo_HostAddress}}/api/products
+
+###
+
+
+
+@id=1
+GET {{WebApplicationDemo_HostAddress}}/api/products/{{id}}
+###
